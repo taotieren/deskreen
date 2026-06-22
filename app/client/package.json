@@ -13,7 +13,7 @@
     "@types/react-dom": "^16.9.0",
     "@types/ua-parser-js": "^0.7.33",
     "i18next": "^19.8.4",
-    "i18next-http-backend": "^1.0.21",
+    "i18next-http-backend": "^3.0.5",
     "jest-sonar-reporter": "^2.0.0",
     "node-forge": "^0.9.1",
     "pixelmatch": "^5.2.1",
